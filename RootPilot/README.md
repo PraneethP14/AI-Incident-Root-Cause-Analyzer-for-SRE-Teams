@@ -5,6 +5,9 @@ RootPilot AI is an AI-powered platform built for SRE and DevOps teams to monitor
 It provides real-time monitoring, AI-based analysis, incident management, and an interactive dashboard to help teams resolve production issues faster.
 
 ---
+## Created :
+Praneeth P
+Vidyashree G
 
 ## ✨ Features
 
